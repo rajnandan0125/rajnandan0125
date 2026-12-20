@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Rajnandan Patil 👋
 
-<!--
-**rajnandan0125/rajnandan0125** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech Student | Artificial Intelligence & Machine Learning
 
-Here are some ideas to get you started:
+I'm a passionate technology learner interested in Artificial Intelligence, Machine Learning, Python, and Software Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Skills
+- Programming: C, C++, Python
+- Core Concepts: Data Structures & Algorithms
+- Areas of Interest: Artificial Intelligence & Machine Learning
+- Tools: Git, GitHub, VS Code
+
+### 📚 Currently Learning
+- Data Structures and Algorithms
+- Machine Learning
+- Python Development
+- Git and GitHub
+
+### 🚀 Projects
+- Programming Foundations – C, C++, and Python practice programs.
+
+### 🎯 Goals
+- Build practical AI & ML projects.
+- Improve problem-solving skills.
+- Contribute to open-source projects.
+- Become a skilled software developer.
+
+### 📫 Connect With Me
+- GitHub: [@rajnandan0125](https://github.com/rajnandan0125)
+
+---
+*Always learning, building, and improving.*
